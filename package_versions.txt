@@ -483,7 +483,7 @@ media-types                     13.0.0                                deb
 mesa-libgallium                 25.0.7-2+deb13u1                      deb       
 mesa-va-drivers                 25.0.7-2+deb13u1                      deb       
 mesa-vulkan-drivers             25.0.7-2+deb13u1                      deb       
-microsoft-edge-stable           158.0.4370.61-1                       deb       
+microsoft-edge-stable           159.0.4402.55-1                       deb       
 mount                           2.41.5-0+deb13u1                      deb       
 ncurses-base                    6.5+20250216-2                        deb       
 ncurses-bin                     6.5+20250216-2                        deb       
